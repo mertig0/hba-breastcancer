@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+skrebate
+openpyxl
+matplotlib
+seaborn
